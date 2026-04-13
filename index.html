@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゴルフの動物タイプ診断</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="quiz-container">
+        <div id="start-area">
+            <h1>ゴルフの動物タイプ診断</h1>
+            <div class="animal-grid">
+                <img src="monkey.jpeg" alt="さる">
+                <img src="gorilla.jpeg" alt="ゴリラ">
+                <img src="rabbit.jpeg" alt="うさぎ">
+                <img src="bear.jpeg" alt="くま">
+            </div>
+            <p class="intro-text">4つの質問で、あなたのスイング特性に合った動物タイプを診断します！</p>
+            <button class="start-btn" onclick="startQuiz()">診断をはじめる</button>
+        </div>
+
+        <div id="question-area" style="display: none;">
+            <p id="question-text">読み込み中...</p>
+            <div id="answer-buttons"></div>
+            <div id="progress"></div>
+        </div>
+
+        <div id="result-area" style="display: none;">
+            <h2>診断結果</h2>
+            <img id="animal-img" src="" alt="結果画像">
+            <h3 id="animal-name"></h3>
+            <p id="animal-description"></p>
+            <button class="retry-btn" onclick="location.reload()">もう一度診断する</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
